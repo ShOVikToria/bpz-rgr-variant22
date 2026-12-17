@@ -1,0 +1,22 @@
+Контрольний вектор: CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H -> 9.8
+
+ID    | Категорія STRIDE           | Елемент DFD            | Вектор CVSS v3.1                             | Оцінка | Рівень
+----------------------------------------------------------------------------------------------------------------------------
+T-01  | E (Elevation of Privilege) | P3 (MissingAC)         | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H | 8.8    | Високий
+T-02  | E (Elevation of Privilege) | P4 (JWT)               | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H | 8.1    | Високий
+T-03  | E (Elevation of Privilege) | P2 (IDOR)              | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N | 7.1    | Високий
+T-04  | I (Information Disclosure) | P2 (IDOR)              | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N | 6.5    | Середній
+T-05  | I (Information Disclosure) | P3 (MissingAC)         | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N | 6.5    | Середній
+T-06  | S (Spoofing)               | P5 (SpoofCookie)       | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N | 8.1    | Високий
+T-07  | S (Spoofing)               | P5 (HijackSession)     | CVSS:3.1/AV:N/AC:H/PR:L/UI:N/S:U/C:H/I:H/A:N | 6.8    | Середній
+T-08  | T (Tampering)              | P4 (JWT)               | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N | 7.1    | Високий
+T-09  | E (Elevation of Privilege) | P1 (WebSecurityConfig) | CVSS:3.1/AV:N/AC:L/PR:N/UI:R/S:U/C:L/I:H/A:N | 7.1    | Високий
+T-10  | I (Information Disclosure) | P5 (Actuator)          | CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:L/I:N/A:N | 5.3    | Середній
+T-11  | I (Information Disclosure) | D1 (HSQLDB)            | CVSS:3.1/AV:L/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N | 7.1    | Високий
+T-12  | T (Tampering)              | D2 (mem:USER)          | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:L | 7.1    | Високий
+T-13  | I (Information Disclosure) | F1, F2 (HTTP потоки)   | CVSS:3.1/AV:A/AC:H/PR:N/UI:N/S:U/C:H/I:L/A:N | 5.9    | Середній
+T-14  | D (Denial of Service)      | D3 (LessonSession)     | CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H | 7.5    | Високий
+T-15  | R (Repudiation)            | D4, P2, P3 (Аудит)     | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:L/A:N | 4.3    | Середній
+T-16  | S (Spoofing)               | E1, F1 (Реєстрація)    | CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:N/I:L/A:L | 6.5    | Середній
+----------------------------------------------------------------------------------------------------------------------------
+Усього загроз: 16 | Загроз високого/критичного ризику (CVSS >= 7.0): 9

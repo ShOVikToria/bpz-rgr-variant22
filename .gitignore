@@ -1,0 +1,14 @@
+# Артефакти збірки та локальне середовище
+webgoat/target/
+*.jar
+*.class
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.log
+~$*.docx
+*.backup_*.docx
+.DS_Store
+Thumbs.db

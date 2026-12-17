@@ -1,0 +1,39 @@
+# Ізольований стенд для аудиту захищеності OWASP WebGoat (Варіант 22).
+# Правила безпеки (підрозд. 1.2 практикуму, ст. 361–363-1 ККУ):
+# - Порти публікуються ВИКЛЮЧНО на петльовому інтерфейсі 127.0.0.1.
+# - Окрема bridge-мережа rgr-isolated (internal: false, як у репозиторії курсу)
+#   забезпечує публікацію порту 127.0.0.1 у Docker Engine 29 та ізоляцію між проєктами.
+# - Після завершення роботи стенд зупиняється командою: docker compose down
+
+name: rgr-webgoat-v22
+
+services:
+  webgoat:
+    image: webgoat/webgoat:v2026.5
+    container_name: rgr-webgoat
+    ports:
+      # Прив'язка строго до 127.0.0.1 унеможливлює доступ із локальної мережі та Інтернету
+      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:9090:9090"
+    environment:
+      TZ: Europe/Kyiv
+      WEBGOAT_PORT: "8080"
+      WEBWOLF_PORT: "9090"
+    networks:
+      - rgr-isolated
+    restart: "no"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "bash", "-c", "exec 3<>/dev/tcp/127.0.0.1/8080 && printf 'GET /WebGoat/actuator/health HTTP/1.0\\r\\nHost: localhost\\r\\n\\r\\n' >&3 && grep -q UP <&3"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+
+networks:
+  rgr-isolated:
+    driver: bridge
+    internal: false

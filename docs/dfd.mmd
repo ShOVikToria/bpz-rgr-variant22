@@ -1,0 +1,36 @@
+%% Діаграма потоків даних (DFD) застосунку OWASP WebGoat v2026.5 (Варіант 22: контроль доступу)
+flowchart LR
+    subgraph TB1["Межа довіри TB1: Зовнішнє клієнтське середовище (недовірена зона)"]
+        E1([E1: Звичайний користувач / Дослідник]):::ext
+        E2([E2: Адміністратор WEBGOAT_ADMIN]):::ext
+    end
+
+    subgraph TB2["Межа довіри TB2: Контейнер OWASP WebGoat (127.0.0.1:8080, rgr-isolated)"]
+        P1[P1: Spring Security / WebSecurityConfig]
+        P2[P2: Модуль IDOR / Профілі]
+        P3[P3: Модуль MissingAC / Користувачі]
+        P4[P4: Модуль JWT / Голосування]
+        P5[P5: Модуль сесій, Cookie та Actuator]
+    end
+
+    subgraph TB3["Межа довіри TB3: Підсистема зберігання даних (локально в контейнері)"]
+        D1[(D1: Файлова БД HSQLDB webgoat)]
+        D2[(D2: Оперативна БД уроків mem:USER)]
+        D3[(D3: Сховище сесій LessonSession)]
+        D4[(D4: Файлова система та журнали)]
+    end
+
+    E1 -->|F1: HTTP запити: логін, IDOR, JWT, Cookie| P1
+    P1 -->|F2: HTTP відповіді HTML/JSON, Set-Cookie| E1
+    E2 -->|F3: HTTP запити до /service/admin/**| P1
+    P1 -->|F4: Перевірка ролей і маршрутизація до IDOR| P2
+    P1 -->|F5: Перевірка ролей і маршрутизація до MissingAC| P3
+    P1 -->|F6: Маршрутизація до JWT та сесійних ендпоїнтів| P4
+    P1 -->|F7: Маршрутизація до SpoofCookie, HijackSession, Actuator| P5
+    P2 <-->|F8: Читання й оновлення стану профілю в сесії| D3
+    P3 <-->|F9: SQL-запити до access_control_users| D2
+    P4 -->|F10: Оновлення лічильників і події голосування| D4
+    P1 <-->|F11: Перевірка облікових даних і збереження прогресу| D1
+    P5 <-->|F12: Перевірка стану та запис діагностики/логів| D4
+
+    classDef ext fill:#eee,stroke:#333,stroke-width:1.5px;

@@ -1,0 +1,23 @@
+=== ПОРІВНЯННЯ АВТОМАТИЗОВАНОГО АНАЛІЗУ «ДО» ТА «ПІСЛЯ» ВИПРАВЛЕНЬ ===
+
+1. Semgrep (увесь scope контролю доступу, 106 файлів): 31 -> 27 знахідок
+   Правила: до={'rules.rgr-v22-java-missing-method-ac': 30, 'java.spring.security.injection.tainted-url-host.tainted-url-host': 1}
+            після={'rules.rgr-v22-java-missing-method-ac': 26, 'java.spring.security.injection.tainted-url-host.tainted-url-host': 1}
+2. Semgrep у виправлених модулях V1-V5: 8 -> 4 знахідок
+   - Усунено в JWTVotesEndpoint.java (S-17, S-19, S-21 — небезпечний .parse() JWT): 3 -> 0
+   - Усунено в MissingFunctionACUsers.java (S-28 — POST /access-control/users без авторизації): 1 -> 0
+3. Gitleaks (секрети в src/main): 14 -> 14 знахідок
+
+Зниклі знахідки Semgrep у цільових модулях V1-V5:
+  [-] rules.rgr-v22-java-missing-method-ac | lessons/idor/IDOREditOtherProfile.java:40
+  [-] rules.rgr-v22-java-missing-method-ac | lessons/jwt/JWTVotesEndpoint.java:141
+  [-] rules.rgr-v22-java-missing-method-ac | lessons/jwt/JWTVotesEndpoint.java:167
+  [-] rules.rgr-v22-java-missing-method-ac | lessons/jwt/JWTVotesEndpoint.java:177
+  [-] rules.rgr-v22-java-missing-method-ac | lessons/jwt/JWTVotesEndpoint.java:192
+  [-] rules.rgr-v22-java-missing-method-ac | lessons/jwt/JWTVotesEndpoint.java:200
+  [-] rules.rgr-v22-java-missing-method-ac | lessons/missingac/MissingFunctionACUsers.java:76
+Залишкові знахідки Semgrep у цільових модулях V1-V5:
+  [=] rules.rgr-v22-java-missing-method-ac | lessons/idor/IDOREditOtherProfile.java:42
+  [=] rules.rgr-v22-java-missing-method-ac | lessons/jwt/JWTVotesEndpoint.java:186
+  [=] rules.rgr-v22-java-missing-method-ac | lessons/jwt/JWTVotesEndpoint.java:210
+  [=] rules.rgr-v22-java-missing-method-ac | lessons/spoofcookie/SpoofCookieAssignment.java:40

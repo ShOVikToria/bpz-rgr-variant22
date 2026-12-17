@@ -1,0 +1,232 @@
+=== 1. SAST (Semgrep) ===
+Усього знахідок: 31 | Помилок сканера: 0
+Розподіл за рівнем: {'ERROR': 31}
+Розподіл за правилами:
+  - rules.rgr-v22-java-missing-method-ac: 30
+  - java.spring.security.injection.tainted-url-host.tainted-url-host: 1
+
+Детальний перелік знахідок Semgrep:
+[S-01] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/container/mailbox/MailboxController.java:58 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-02] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/container/mailbox/MailboxController.java:67 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-03] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/container/users/RegistrationController.java:36 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-04] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/hijacksession/HijackSessionAssignment.java:41 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-05] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/idor/IDORDiffAttributes.java:26 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-06] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/idor/IDOREditOtherProfile.java:40 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-07] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/idor/IDORLogin.java:47 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-08] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/idor/IDORViewOwnProfileAltUrl.java:32 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-09] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTDecodeEndpoint.java:20 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-10] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTQuiz.java:24 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-11] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java:49 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-12] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java:83 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-13] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java:91 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-14] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java:108 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-15] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java:121 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-16] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTSecretKeyEndpoint.java:59 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-17] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java:141 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-18] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java:167 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-19] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java:177 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-20] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java:192 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-21] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/JWTVotesEndpoint.java:200 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-22] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderJKUEndpoint.java:40 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-23] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderJKUEndpoint.java:49 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-24] ERROR | java.spring.security.injection.tainted-url-host.tainted-url-host | src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderJKUEndpoint.java:57 | CWE: CWE-918: Server-Side Request Forgery (SSRF)
+       Фрагмент: requires login
+       Опис: User data flows into the host portion of this manually-constructed URL. This could allow an attacker to send data to their own server, potentially exposing sensitive data such as c
+[S-25] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderKIDEndpoint.java:48 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-26] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/jwt/claimmisuse/JWTHeaderKIDEndpoint.java:57 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-27] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/missingac/MissingFunctionACHiddenMenus.java:26 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-28] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/missingac/MissingFunctionACUsers.java:76 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-29] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/missingac/MissingFunctionACYourHash.java:34 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-30] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/missingac/MissingFunctionACYourHashAdmin.java:37 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+[S-31] ERROR | rules.rgr-v22-java-missing-method-ac | src/main/java/org/owasp/webgoat/lessons/spoofcookie/SpoofCookieAssignment.java:40 | CWE: CWE-862: Missing Authorization, CWE-639: Authorization Bypass Through User-Controlled Key, CWE-347: Improper Verification of Cryptographic Signature
+       Фрагмент: requires login
+       Опис: Контролер обробляє станозмінний HTTP-запит (@PostMapping/@PutMapping/@DeleteMapping) без декларативної анотації авторизації (@PreAuthorize/@Secured/@RolesAllowed) або виконує небез
+
+=== 2. SCA та SBOM (Trivy / CycloneDX) ===
+SBOM: bomFormat=CycloneDX, specVersion=1.7, components=228, dependencies=229
+Усього вразливостей у залежностях: 55 | За рівнем: {'HIGH': 32, 'MEDIUM': 18, 'CRITICAL': 5}
+[D-01] HIGH | CVE-2026-89407 | com.fasterxml.jackson.core:jackson-core (2.21.5 -> fix: 2.18.11, 2.21.7, 2.22.3) | CVSS: ghsa:7.5, redhat:5.9 | CWE: CWE-400, CWE-1333 | Target: Java
+       Опис: com.fasterxml.jackson/jackson-core: tools.jackson.core/jackson-core: Jackson-core: Denial of Service via regular expression backtracking
+[D-02] HIGH | CVE-2026-89425 | com.fasterxml.jackson.core:jackson-core (2.21.5 -> fix: 2.21.7, 2.22.3, 2.18.11) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400, CWE-770 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-core: Jackson-core: Denial of Service via unbounded StringBuilder growth during malformed token processing
+[D-03] HIGH | CVE-2026-68497 | com.fasterxml.jackson.core:jackson-databind (2.21.5 -> fix: 2.18.10, 2.21.6, 2.22.2) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400, CWE-1333 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core/jackson-databind: jackson-databind: CPU Denial of Service via unbounded numeric parsin
+[D-04] HIGH | CVE-2026-91776 | com.fasterxml.jackson.core:jackson-databind (2.21.5 -> fix: 2.18.11, 2.21.7, 2.22.3) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400 | Target: Java
+       Опис: jackson-databind: com.fasterxml.jackson/jackson-core: jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase
+[D-05] HIGH | CVE-2026-91777 | com.fasterxml.jackson.core:jackson-databind (2.21.5 -> fix: 2.21.7, 2.18.11, 2.22.3) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core:jackson-databind: Jackson-databind: Denial of Service via quadratic forward-reference 
+[D-06] MEDIUM | CVE-2026-19032 | com.fasterxml.jackson.core:jackson-databind (2.21.5 -> fix: 2.18.10, 2.21.6, 2.22.2) | CVSS: ghsa:5.3, redhat:5.3 | CWE: CWE-470, CWE-610 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core/jackson-databind: Jackson-databind: Uncontrolled URI scheme resolution in Path deseria
+[D-07] MEDIUM | CVE-2026-83557 | com.fasterxml.jackson.core:jackson-databind (2.21.5 -> fix: 2.18.10, 2.21.6, 2.22.2) | CVSS: ghsa:5.6, redhat:5.6 | CWE: CWE-502, CWE-915 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core/jackson-databind: jackson-databind: Path traversal via incomplete type validation
+[D-08] CRITICAL | CVE-2013-7285 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.7, 1.4.11) | CVSS: ghsa:9.8, nvd:9.8 | CWE: CWE-78 | Target: Java
+       Опис: XStream: remote code execution due to insecure XML deserialization
+[D-09] HIGH | CVE-2016-3674 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.9) | CVSS: ghsa:7.5, nvd:7.5, redhat:5.3 | CWE: CWE-200 | Target: Java
+       Опис: XStream: enabled processing of external entities
+[D-10] HIGH | CVE-2017-7957 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.10) | CVSS: ghsa:7.5, nvd:7.5, redhat:5.9 | CWE: CWE-20 | Target: Java
+       Опис: XStream: DoS when unmarshalling void type
+[D-11] HIGH | CVE-2020-26217 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.14-java7) | CVSS: bitnami:8.8, ghsa:8.1, nvd:8.8, redhat:9 | CWE: CWE-78 | Target: Java
+       Опис: XStream: remote code execution due to insecure XML deserialization when relying on blocklists
+[D-12] HIGH | CVE-2021-21341 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:7.5, ghsa:7.5, nvd:7.5, redhat:5.9 | CWE: CWE-400, CWE-502 | Target: Java
+       Опис: XStream: allow a remote attacker to cause DoS only by manipulating the processed input stream
+[D-13] HIGH | CVE-2021-29505 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.17) | CVSS: ghsa:7.5, nvd:8.8, redhat:7.5 | CWE: CWE-94, CWE-502 | Target: Java
+       Опис: XStream: remote command execution attack by manipulating the processed input stream
+[D-14] HIGH | CVE-2021-39139 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.8, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of Xalan xsltc.trax.TemplatesImpl
+[D-15] HIGH | CVE-2021-39141 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of com.sun.xml.internal.ws.client.sei.*
+[D-16] HIGH | CVE-2021-39144 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-94, CWE-502, CWE-306 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of sun.tracing.*
+[D-17] HIGH | CVE-2021-39145 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of com.sun.jndi.ldap.LdapBindingEnumeration
+[D-18] HIGH | CVE-2021-39146 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of javax.swing.UIDefaults$ProxyLazyValue
+[D-19] HIGH | CVE-2021-39147 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of com.sun.jndi.ldap.LdapSearchEnumeration
+[D-20] HIGH | CVE-2021-39148 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of com.sun.jndi.toolkit.dir.ContextEnumerator
+[D-21] HIGH | CVE-2021-39149 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of com.sun.corba.*
+[D-22] HIGH | CVE-2021-39150 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-502, CWE-918 | Target: Java
+       Опис: xstream: Server-side request forgery (SSRF) via unsafe deserialization of com.sun.xml.internal.ws.client.sei.*
+[D-23] HIGH | CVE-2021-39151 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of com.sun.jndi.ldap.LdapBindingEnumeration
+[D-24] HIGH | CVE-2021-39152 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-502, CWE-918 | Target: Java
+       Опис: xstream: Server-side request forgery (SSRF) via unsafe deserialization of jdk.nashorn.internal.runtime.Source$URLData
+[D-25] HIGH | CVE-2021-39153 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of Xalan xsltc.trax.TemplatesImpl
+[D-26] HIGH | CVE-2021-39154 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:8.6, nvd:8.5, redhat:8.5 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: xstream: Arbitrary code execution via unsafe deserialization of javax.swing.UIDefaults$ProxyLazyValue
+[D-27] HIGH | CVE-2021-43859 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.19) | CVSS: bitnami:7.5, ghsa:7.5, nvd:7.5, redhat:7.5 | CWE: CWE-400 | Target: Java
+       Опис: xstream: Injecting highly recursive collections or maps can cause a DoS
+[D-28] HIGH | CVE-2022-40151 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.20) | CVSS: ghsa:7.5, nvd:7.5, redhat:7.5 | CWE: CWE-121, CWE-787 | Target: Java
+       Опис: xstream: Xstream to serialise XML data was vulnerable to Denial of Service attacks
+[D-29] HIGH | CVE-2022-41966 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.20) | CVSS: ghsa:8.2, nvd:7.5, redhat:7.5 | CWE: CWE-120, CWE-121, CWE-502, CWE-674 | Target: Java
+       Опис: xstream: Denial of Service by injecting recursive collections or maps based on element's hash values raising a stack overflow
+[D-30] HIGH | CVE-2024-47072 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.21) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-121, CWE-502 | Target: Java
+       Опис: com.thoughtworks.xstream: XStream is vulnerable to a Denial of Service attack due to stack overflow from a manipulated binary input stream
+[D-31] MEDIUM | CVE-2020-26258 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.15) | CVSS: ghsa:6.3, nvd:7.7, redhat:7.7 | CWE: CWE-918 | Target: Java
+       Опис: XStream: Server-Side Forgery Request vulnerability can be activated when unmarshalling
+[D-32] MEDIUM | CVE-2020-26259 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.15) | CVSS: ghsa:6.8, nvd:6.8, redhat:6.8 | CWE: CWE-78 | Target: Java
+       Опис: XStream: arbitrary file deletion on the local host when unmarshalling
+[D-33] MEDIUM | CVE-2021-21342 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:9.1, ghsa:5.3, nvd:9.1, redhat:7.4 | CWE: CWE-502, CWE-918 | Target: Java
+       Опис: XStream: SSRF via crafted input stream
+[D-34] MEDIUM | CVE-2021-21343 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:7.5, ghsa:5.3, nvd:7.5, redhat:5.9 | CWE: CWE-73, CWE-502 | Target: Java
+       Опис: XStream: arbitrary file deletion on the local host via crafted input stream
+[D-35] MEDIUM | CVE-2021-21344 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:9.8, ghsa:5.3, nvd:9.8, redhat:7.3 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: XStream: Unsafe deserizaliation of javax.sql.rowset.BaseRowSet
+[D-36] MEDIUM | CVE-2021-21345 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:10, ghsa:5.8, nvd:9.9, redhat:8.5 | CWE: CWE-94, CWE-502, CWE-78 | Target: Java
+       Опис: XStream: Unsafe deserizaliation of com.sun.corba.se.impl.activation.ServerTableEntry
+[D-37] MEDIUM | CVE-2021-21346 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:9.8, ghsa:6.1, nvd:9.8, redhat:8.1 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: XStream: Unsafe deserizaliation of sun.swing.SwingLazyValue
+[D-38] MEDIUM | CVE-2021-21347 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:9.8, ghsa:6.1, nvd:9.8, redhat:8.1 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: XStream: Unsafe deserizaliation of com.sun.tools.javac.processing.JavacProcessingEnvironment NameProcessIterator
+[D-39] MEDIUM | CVE-2021-21348 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:7.5, ghsa:5.3, nvd:7.5, redhat:5.9 | CWE: CWE-400, CWE-502 | Target: Java
+       Опис: XStream: ReDoS vulnerability
+[D-40] MEDIUM | CVE-2021-21349 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:8.6, ghsa:6.1, nvd:8.6, redhat:5.9 | CWE: CWE-502, CWE-918 | Target: Java
+       Опис: XStream: SSRF can be activated unmarshalling with XStream to access data streams from an arbitrary URL referencing a resource in an intranet or the lo
+[D-41] MEDIUM | CVE-2021-21350 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:9.8, ghsa:5.3, nvd:9.8, redhat:8.1 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: XStream: Unsafe deserizaliation of com.sun.org.apache.bcel.internal.util.ClassLoader
+[D-42] MEDIUM | CVE-2021-21351 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.16) | CVSS: bitnami:9.1, ghsa:5.4, nvd:9.1, redhat:8 | CWE: CWE-434, CWE-502 | Target: Java
+       Опис: XStream: allow a remote attacker to load and execute arbitrary code from a remote host only by manipulating the processed input stream
+[D-43] MEDIUM | CVE-2021-39140 | com.thoughtworks.xstream:xstream (1.4.5 -> fix: 1.4.18) | CVSS: ghsa:6.5, nvd:6.3, redhat:6.5 | CWE: CWE-502, CWE-835 | Target: Java
+       Опис: xstream: Infinite loop DoS via unsafe deserialization of sun.reflect.annotation.AnnotationInvocationHandler
+[D-44] MEDIUM | CVE-2025-48924 | org.apache.commons:commons-lang3 (3.14.0 -> fix: 3.18.0) | CVSS: ghsa:6.5, redhat:3.7 | CWE: CWE-674 | Target: Java
+       Опис: commons-lang/commons-lang: org.apache.commons/commons-lang3: Uncontrolled Recursion vulnerability in Apache Commons Lang
+[D-45] CRITICAL | CVE-2026-65182 | org.apache.tomcat.embed:tomcat-embed-core (11.0.24 -> fix: 11.0.25, 10.1.58, 9.0.121) | CVSS: bitnami:9.1, ghsa:9.1, redhat:8.2 | CWE: CWE-284, CWE-863 | Target: Java
+       Опис: tomcat: Apache Tomcat: Security constraint bypass due to improper access control
+[D-46] CRITICAL | CVE-2026-65637 | org.apache.tomcat.embed:tomcat-embed-core (11.0.24 -> fix: 11.0.25, 10.1.59, 9.0.121) | CVSS: bitnami:9.8, ghsa:9.8, redhat:6.5 | CWE: CWE-20 | Target: Java
+       Опис: tomcat: Apache Tomcat: Improper Input Validation allows HTTP/2 no-authority bypass of strict SNI validation
+[D-47] CRITICAL | CVE-2026-65905 | org.apache.tomcat.embed:tomcat-embed-core (11.0.24 -> fix: 11.0.25, 10.1.58, 9.0.121) | CVSS: bitnami:9.8, ghsa:9.8, redhat:4.8 | CWE: CWE-294 | Target: Java
+       Опис: tomcat: Apache Tomcat: Authentication bypass via limited replay attack in DIGEST authenticator
+[D-48] CRITICAL | CVE-2026-68525 | org.apache.tomcat.embed:tomcat-embed-core (11.0.24 -> fix: 11.0.25, 10.1.58, 9.0.121) | CVSS: bitnami:9.1, ghsa:9.1, redhat:6.5 | CWE: CWE-863 | Target: Java
+       Опис: tomcat: Apache Tomcat: Unauthorized resource access via FORM authentication bypass
+[D-49] HIGH | CVE-2026-89407 | tools.jackson.core:jackson-core (3.1.5 -> fix: 3.1.7, 3.2.2) | CVSS: ghsa:7.5, redhat:5.9 | CWE: CWE-400, CWE-1333 | Target: Java
+       Опис: com.fasterxml.jackson/jackson-core: tools.jackson.core/jackson-core: Jackson-core: Denial of Service via regular expression backtracking
+[D-50] HIGH | CVE-2026-89425 | tools.jackson.core:jackson-core (3.1.5 -> fix: 3.1.7, 3.2.3) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400, CWE-770 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-core: Jackson-core: Denial of Service via unbounded StringBuilder growth during malformed token processing
+[D-51] HIGH | CVE-2026-68497 | tools.jackson.core:jackson-databind (3.1.5 -> fix: 3.2.2, 3.1.6) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400, CWE-1333 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core/jackson-databind: jackson-databind: CPU Denial of Service via unbounded numeric parsin
+[D-52] HIGH | CVE-2026-91776 | tools.jackson.core:jackson-databind (3.1.5 -> fix: 3.1.7, 3.2.3) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400 | Target: Java
+       Опис: jackson-databind: com.fasterxml.jackson/jackson-core: jackson-databind: Denial of Service via unbounded cache growth in TypeDeserializerBase
+[D-53] HIGH | CVE-2026-91777 | tools.jackson.core:jackson-databind (3.1.5 -> fix: 3.1.7, 3.2.3) | CVSS: ghsa:7.5, redhat:7.5 | CWE: CWE-400 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core:jackson-databind: Jackson-databind: Denial of Service via quadratic forward-reference 
+[D-54] MEDIUM | CVE-2026-19032 | tools.jackson.core:jackson-databind (3.1.5 -> fix: 3.1.6, 3.2.2) | CVSS: ghsa:5.3, redhat:5.3 | CWE: CWE-470, CWE-610 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core/jackson-databind: Jackson-databind: Uncontrolled URI scheme resolution in Path deseria
+[D-55] MEDIUM | CVE-2026-83557 | tools.jackson.core:jackson-databind (3.1.5 -> fix: 3.1.6, 3.2.2) | CVSS: ghsa:5.6, redhat:5.6 | CWE: CWE-502, CWE-915 | Target: Java
+       Опис: com.fasterxml.jackson.core/jackson-databind: tools.jackson.core/jackson-databind: jackson-databind: Path traversal via incomplete type validation
+
+=== 3. Сканування секретів (Gitleaks) ===
+Усього знахідок секретів: 14
+[G-01] generic-api-key | src/main/java/org/owasp/webgoat/lessons/challenges/challenge7/Assignment7.java:36 | Entropy=3.57 | Match='ADMIN_PASSWORD_LINK = "375afe1104f4a487a73823c50a9292a2"' | Secret='375afe1104f4a487a73823c50a9292a2'
+[G-02] private-key | src/main/java/org/owasp/webgoat/lessons/cryptography/CryptoUtil.java:49 | Entropy=4.51 | Match='-----BEGIN PRIVATE KEY-----\\n";\r     encodedString =\r         encodedString\r             + new Strin' | Secret='-----BEGIN PRIVATE KEY-----\\n";\r\n    encodedString =\r\n      '
+[G-03] private-key | src/main/java/org/owasp/webgoat/lessons/cryptography/CryptoUtil.java:137 | Entropy=4.50 | Match='-----BEGIN PRIVATE KEY-----", "");\r     privateKeyPem = privateKeyPem.replace("-----END PRIVATE KEY-' | Secret='-----BEGIN PRIVATE KEY-----", "");\r\n    privateKeyPem = priv'
+[G-04] generic-api-key | src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java:45 | Entropy=3.88 | Match='PASSWORD = "bm5nhSkxCXZkKRy4"' | Secret='bm5nhSkxCXZkKRy4'
+[G-05] generic-api-key | src/main/java/org/owasp/webgoat/lessons/jwt/JWTRefreshEndpoint.java:46 | Entropy=3.75 | Match='JWT_PASSWORD = "bm5n3SkxCX4kKRy4"' | Secret='bm5n3SkxCX4kKRy4'
+[G-06] generic-api-key | src/main/java/org/owasp/webgoat/lessons/securitymisconfiguration/ActuatorExposureTask.java:28 | Entropy=3.68 | Match='LEAKED_API_KEY = "INTERNAL-API-KEY-987"' | Secret='INTERNAL-API-KEY-987'
+[G-07] jwt | src/main/resources/lessons/jwt/documentation/JWT_libraries.adoc:28 | Entropy=5.53 | Match='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE' | Secret='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIxMjM0NTY3ODk'
+[G-08] jwt | src/main/resources/lessons/jwt/documentation/JWT_libraries.adoc:40 | Entropy=5.45 | Match='eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2' | Secret='eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMjM0NTY3ODkw'
+[G-09] jwt | src/main/resources/lessons/jwt/documentation/JWT_libraries.adoc:56 | Entropy=5.20 | Match='eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMjM0NTY3ODkwIiwibmFtZSI6IkpvaG4gRG9lIiwiaWF0IjoxNTE2' | Secret='eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMjM0NTY3ODkw'
+[G-10] jwt | src/main/resources/lessons/jwt/documentation/JWT_libraries_assignment.adoc:7 | Entropy=5.16 | Match='eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMjM0NTY3ODkwIiwidXNlciI6IkpvaG4gRG9lIiwiYWRtaW4iOnRy' | Secret='eyJhbGciOiJub25lIiwidHlwIjoiSldUIn0.eyJzdWIiOiIxMjM0NTY3ODkw'
+[G-11] generic-api-key | src/main/resources/lessons/jwt/documentation/JWT_refresh.adoc:32 | Entropy=3.66 | Match='refresh_token":"4a9a0b1eac1a34201b3c5659944e8b7"' | Secret='4a9a0b1eac1a34201b3c5659944e8b7'
+[G-12] jwt | src/main/resources/lessons/jwt/documentation/JWT_signing_solution.adoc:35 | Entropy=5.64 | Match='eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE2MDgxMjg1NjYsImFkbWluIjoiZmFsc2UiLCJ1c2VyIjoiVG9tIn0.rTSX6PSXqUoGUvQ' | Secret='eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE2MDgxMjg1NjYsImFkbWluIjoiZmF'
+[G-13] jwt | src/main/resources/lessons/jwt/images/logs.txt:2 | Entropy=5.61 | Match='eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1MjYxMzE0MTEsImV4cCI6MTUyNjIxNzgxMSwiYWRtaW4iOiJmYWxzZSIsInVzZXIiOiJ' | Secret='eyJhbGciOiJIUzUxMiJ9.eyJpYXQiOjE1MjYxMzE0MTEsImV4cCI6MTUyNjI'
+[G-14] generic-api-key | src/main/resources/lessons/jwt/js/jwt-refresh.js:10 | Entropy=3.88 | Match='password: "bm5nhSkxCXZkKRy4"' | Secret='bm5nhSkxCXZkKRy4'

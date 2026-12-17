@@ -1,0 +1,5 @@
+V1 | CWE-862, CWE-269   | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:H | 8.8  | Високий | Відсутність функціонального контролю доступу (MissingFunctionACUsers)
+V2 | CWE-347, CWE-862   | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:N/I:H/A:H | 8.1  | Високий | Обхід перевірки підпису JWT (JWTVotesEndpoint)
+V3 | CWE-639, CWE-915   | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:L/I:H/A:N | 7.1  | Високий | IDOR та Mass Assignment при редагуванні профілю (IDOREditOtherProfile)
+V4 | CWE-639            | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:N/A:N | 6.5  | Середній | Горизонтальний IDOR під час перегляду чужого профілю (IDORViewOtherProfile)
+V5 | CWE-565, CWE-327   | CVSS:3.1/AV:N/AC:L/PR:L/UI:N/S:U/C:H/I:H/A:N | 8.1  | Високий | Незахищена автентифікаційна cookie spoof_auth (SpoofCookieAssignment)
